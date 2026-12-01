@@ -1,0 +1,4 @@
+{
+  "global": { "cmd-shift-m": "mod.open:voice" },
+  "mod:voice": { "cmd-shift-m": "voice.stop" }
+}
